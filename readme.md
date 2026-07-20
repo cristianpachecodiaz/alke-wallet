@@ -1,4 +1,4 @@
-# Alke Wallet 💳
+# Alke Wallet
 
 Alke Wallet es una aplicación de billetera digital diseñada para una empresa fintech. Su objetivo principal es brindar a los usuarios una solución segura, dinámica y fácil de usar para administrar sus activos financieros de manera completamente digital.
 
